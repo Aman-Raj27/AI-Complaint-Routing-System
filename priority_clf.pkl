@@ -1,0 +1,14 @@
+{
+  "classifier": {
+    "accuracy": 0.35,
+    "f1_weighted": 0.3422
+  },
+  "regressor": {
+    "mae": 0.8516,
+    "rmse": 1.0619,
+    "r2": 0.7563
+  },
+  "embedding_model": "paraphrase-multilingual-MiniLM-L12-v2",
+  "embedding_dim": 384,
+  "train_samples": 100
+}

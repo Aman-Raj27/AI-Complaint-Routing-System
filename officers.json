@@ -1,0 +1,101 @@
+id,text,priority,actual_days_to_resolve,category
+CMP0001,The road near my house has a huge pothole that damaged my vehicle. This is an ongoing issue.,High,4,infrastructure
+CMP0002,Damaged road causing accidents near school zone.,Med,6,infrastructure
+CMP0003,Main street bridge is showing cracks and is unsafe for traffic. Please resolve urgently.,High,3,infrastructure
+CMP0004,Dead animals lying on road causing smell and disease. Kindly take immediate action.,Med,7,environment
+CMP0005,Air quality very poor due to burning of garbage in open.,Low,8,environment
+CMP0006,Park mein raat ko ashleel harkat ho rahi hai. This is an ongoing issue.,High,2,safety
+CMP0007,Main street bridge is showing cracks and is unsafe for traffic. Multiple residents have complained.,High,5,infrastructure
+CMP0008,Air quality very poor due to burning of garbage in open.,Low,7,environment
+CMP0009,Group of men harassing women near metro station daily. Kindly take immediate action.,High,3,safety
+CMP0010,Kachra jalane se poore mohalle mein dhuaan bhar gaya. Kindly take immediate action.,High,2,environment
+CMP0011,Road repair work has been pending for 3 months in sector 7. This is an ongoing issue.,Low,10,infrastructure
+CMP0012,El camino principal tiene muchos baches que dañan los autos. This is an ongoing issue.,Med,8,infrastructure
+CMP0013,Paani ki supply teen din se band hai. This is an ongoing issue.,High,2,utilities
+CMP0014,Highway overpass has loose concrete falling on vehicles. Please resolve urgently.,Med,7,infrastructure
+CMP0015,Garbage bin overflowing near children's park. Multiple residents have complained.,High,3,utilities
+CMP0016,Dead animals lying on road causing smell and disease. This is an ongoing issue.,Low,7,environment
+CMP0017,No water supply in our area since yesterday morning. This is an ongoing issue.,Med,3,utilities
+CMP0018,Water meter showing wrong readings for past 2 months. This is an ongoing issue.,High,2,utilities
+CMP0019,Noise complaint: neighbor playing music loudly past midnight. Please resolve urgently.,High,1,safety
+CMP0020,Chemical smell from nearby factory making residents sick. This is an ongoing issue.,Low,10,environment
+CMP0021,Una fábrica está lanzando humo negro cerca de las casas. This is an ongoing issue.,High,2,environment
+CMP0022,"Pest infestation in public park, rats visible in daytime.",Low,7,environment
+CMP0023,Garbage not collected for over a week in residential colony. Multiple residents have complained.,Med,4,utilities
+CMP0024,Stray dogs attacking people near market area. Multiple residents have complained.,Med,5,safety
+CMP0025,Main street bridge is showing cracks and is unsafe for traffic. Kindly take immediate action.,Med,8,infrastructure
+CMP0026,Footpath is broken and elderly people are falling down. Multiple residents have complained.,High,3,infrastructure
+CMP0027,"Electricity meter not working, bill showing incorrect amount. Please resolve urgently.",Med,2,electricity
+CMP0028,"Electricity meter not working, bill showing incorrect amount. Kindly take immediate action.",High,2,electricity
+CMP0029,"Sewer line broken, waste water entering homes. Kindly take immediate action.",Low,7,utilities
+CMP0030,Repeated theft incidents in our housing society at night.,Low,6,safety
+CMP0031,No water supply in our area since yesterday morning. Please resolve urgently.,Low,5,utilities
+CMP0032,Street repair near market area has been ignored for weeks.,Low,10,infrastructure
+CMP0033,Garbage bin overflowing near children's park. Kindly take immediate action.,High,3,utilities
+CMP0034,Una fábrica está lanzando humo negro cerca de las casas. Please resolve urgently.,Low,8,environment
+CMP0035,Hay un corte de luz en toda la manzana desde anoche. This is an ongoing issue.,High,2,electricity
+CMP0036,Road repair work has been pending for 3 months in sector 7. Please resolve urgently.,High,3,infrastructure
+CMP0037,Chemical smell from nearby factory making residents sick. Please resolve urgently.,Med,4,environment
+CMP0038,The road near my house has a huge pothole that damaged my vehicle. Please resolve urgently.,High,3,infrastructure
+CMP0039,Streetlight not working on the highway for 2 weeks. Kindly take immediate action.,High,2,electricity
+CMP0040,"Sewer line broken, waste water entering homes. Please resolve urgently.",Med,5,utilities
+CMP0041,"Pest infestation in public park, rats visible in daytime. Please resolve urgently.",Low,10,environment
+CMP0042,Sewage overflow on the main road causing health hazard.,Med,4,utilities
+CMP0043,Hay actividad sospechosa cerca del colegio por las noches. Multiple residents have complained.,Low,5,safety
+CMP0044,The road near my house has a huge pothole that damaged my vehicle. Multiple residents have complained.,Med,6,infrastructure
+CMP0045,Water pipe burst flooding the street near bus stand. Please resolve urgently.,Med,3,utilities
+CMP0046,Drug peddlers operating near school premises. This is an ongoing issue.,High,1,safety
+CMP0047,"Vandalism reported at community center, CCTV cameras broken.",High,3,safety
+CMP0048,Main street bridge is showing cracks and is unsafe for traffic. Please resolve urgently.,High,6,infrastructure
+CMP0049,Road accident happened due to missing traffic signal. Multiple residents have complained.,Low,5,safety
+CMP0050,Repeated theft incidents in our housing society at night. Multiple residents have complained.,High,2,safety
+CMP0051,Hay un corte de luz en toda la manzana desde anoche. Kindly take immediate action.,Med,3,electricity
+CMP0052,Water pipe burst flooding the street near bus stand. This is an ongoing issue.,High,1,utilities
+CMP0053,Chemical smell from nearby factory making residents sick.,Low,7,environment
+CMP0054,Highway overpass has loose concrete falling on vehicles. Multiple residents have complained.,Med,7,infrastructure
+CMP0055,Damaged road causing accidents near school zone.,Low,9,infrastructure
+CMP0056,Factory emitting black smoke violating pollution norms. Please resolve urgently.,Med,5,environment
+CMP0057,"Contaminated water in public tap, residents falling ill.",Med,7,environment
+CMP0058,"Contaminated water in public tap, residents falling ill. Kindly take immediate action.",Med,6,environment
+CMP0059,Paani ki supply teen din se band hai. Please resolve urgently.,High,1,utilities
+CMP0060,Exposed wiring on electric pole near school. This is an ongoing issue.,Low,3,electricity
+CMP0061,Street repair near market area has been ignored for weeks. Kindly take immediate action.,Low,9,infrastructure
+CMP0062,Damaged road causing accidents near school zone. Please resolve urgently.,Med,7,infrastructure
+CMP0063,Streetlight not working on the highway for 2 weeks. Please resolve urgently.,High,1,electricity
+CMP0064,"Vandalism reported at community center, CCTV cameras broken. This is an ongoing issue.",Med,5,safety
+CMP0065,Illegal dumping of industrial waste near the river. Kindly take immediate action.,High,4,environment
+CMP0066,Construction debris blocking the pedestrian walkway on 5th avenue. This is an ongoing issue.,High,3,infrastructure
+CMP0067,Mosquito breeding in stagnant water near our colony. This is an ongoing issue.,High,2,environment
+CMP0068,Voltage fluctuation damaging household appliances. This is an ongoing issue.,Med,3,electricity
+CMP0069,Main street bridge is showing cracks and is unsafe for traffic. Multiple residents have complained.,Low,9,infrastructure
+CMP0070,Meri gali mein sadak bahut kharab hai aur gaadh hai. Please resolve urgently.,Med,8,infrastructure
+CMP0071,Garbage bin overflowing near children's park. Kindly take immediate action.,Med,5,utilities
+CMP0072,Main street bridge is showing cracks and is unsafe for traffic.,Low,10,infrastructure
+CMP0073,Illegal dumping of industrial waste near the river. This is an ongoing issue.,Med,5,environment
+CMP0074,Drug peddlers operating near school premises.,High,1,safety
+CMP0075,Voltage fluctuation damaging household appliances. Please resolve urgently.,Med,3,electricity
+CMP0076,Una fábrica está lanzando humo negro cerca de las casas. Kindly take immediate action.,Low,8,environment
+CMP0077,Garbage not collected for over a week in residential colony. Multiple residents have complained.,High,3,utilities
+CMP0078,Hay un corte de luz en toda la manzana desde anoche. Please resolve urgently.,High,1,electricity
+CMP0079,Repeated theft incidents in our housing society at night. Multiple residents have complained.,High,2,safety
+CMP0080,Power outage every evening between 6pm-9pm. Please resolve urgently.,High,1,electricity
+CMP0081,Park mein raat ko ashleel harkat ho rahi hai. This is an ongoing issue.,Low,6,safety
+CMP0082,"Electricity meter not working, bill showing incorrect amount. Multiple residents have complained.",Med,3,electricity
+CMP0083,Main street bridge is showing cracks and is unsafe for traffic. This is an ongoing issue.,High,5,infrastructure
+CMP0084,Main street bridge is showing cracks and is unsafe for traffic. Kindly take immediate action.,Med,8,infrastructure
+CMP0085,Stray dogs attacking people near market area. Kindly take immediate action.,High,3,safety
+CMP0086,Drainage blocked causing water logging in basement.,Med,3,utilities
+CMP0087,Chemical smell from nearby factory making residents sick. Please resolve urgently.,Med,4,environment
+CMP0088,Street lights keep flickering causing road accidents at night. This is an ongoing issue.,Med,2,electricity
+CMP0089,"Electricity meter not working, bill showing incorrect amount. This is an ongoing issue.",Med,3,electricity
+CMP0090,Suspicious package found near shopping mall entrance. Kindly take immediate action.,High,2,safety
+CMP0091,Drug peddlers operating near school premises. Kindly take immediate action.,Med,4,safety
+CMP0092,Illegal dumping of industrial waste near the river. This is an ongoing issue.,High,3,environment
+CMP0093,"Contaminated water in public tap, residents falling ill. This is an ongoing issue.",Med,7,environment
+CMP0094,"Sewer line broken, waste water entering homes. Multiple residents have complained.",Med,5,utilities
+CMP0095,Sewage overflow on the main road causing health hazard. This is an ongoing issue.,Med,5,utilities
+CMP0096,Kachra jalane se poore mohalle mein dhuaan bhar gaya.,Low,8,environment
+CMP0097,Voltage fluctuation damaging household appliances. Please resolve urgently.,High,1,electricity
+CMP0098,Garbage bin overflowing near children's park. Kindly take immediate action.,Low,5,utilities
+CMP0099,Hay actividad sospechosa cerca del colegio por las noches. Kindly take immediate action.,High,3,safety
+CMP0100,Noise complaint: neighbor playing music loudly past midnight. Multiple residents have complained.,High,3,safety
